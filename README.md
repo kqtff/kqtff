@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hey, I'm Kq 👋
 
-<!--
-**kqtff/kqtff** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Minecraft server stuff and bots.
 
-Here are some ideas to get you started:
+### 🔥 Hellcore
+My Minecraft BedWars server.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**IP:** `play.hellcore.net`
+
+- BedWars and Bedfight minigames
+- Ranked BedWars and replay systems
+- Custom server plugins and Discord bots
+
+### 🎮 Minecraft
+- **[McFleet](https://github.com/kqtff/McFleet)**: player stats for the McFleet network
+
+### 🛠️ Tech
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord%20Bots-5865F2?style=flat&logo=discord&logoColor=white)
+
+### 📊 Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=kqtff&show_icons=true&hide_border=true)
