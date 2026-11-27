@@ -3,7 +3,7 @@
 I build Minecraft server stuff and bots.
 
 ### 🔥 Hellcore
-My Minecraft BedWars server.
+A Minecraft BedWars project I'm working on.
 
 **IP:** `play.hellcore.net`  
 **Ranked BedWars:** [hellcore.net/rbw](https://hellcore.net/rbw)
