@@ -6,7 +6,7 @@ I build Minecraft server stuff and bots.
 A Minecraft BedWars project I'm working on.
 
 **IP:** `play.hellcore.net`  
-**Ranked BedWars:** [hellcore.net/rbw](https://hellcore.net/rbw)
+**Ranked BedWars:** [www.hellcore.net/rbw](https://www.hellcore.net/rbw)
 
 - BedWars and Bedfight minigames
 - Ranked BedWars and replay systems
