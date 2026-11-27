@@ -5,7 +5,8 @@ I build Minecraft server stuff and bots.
 ### 🔥 Hellcore
 My Minecraft BedWars server.
 
-**IP:** `play.hellcore.net`
+**IP:** `play.hellcore.net`  
+**Ranked BedWars:** [hellcore.net/rbw](https://hellcore.net/rbw)
 
 - BedWars and Bedfight minigames
 - Ranked BedWars and replay systems
