@@ -23,5 +23,4 @@ A Minecraft BedWars project I'm working on.
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Discord](https://img.shields.io/badge/Discord%20Bots-5865F2?style=flat&logo=discord&logoColor=white)
 
-### 📊 Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=kqtff&show_icons=true&hide_border=true)
+
