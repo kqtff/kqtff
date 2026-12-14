@@ -1,19 +1,6 @@
-# Hey, I'm Kq 👋
+# Hey, I'm Kq 
 
 I build Minecraft server stuff and bots.
-
-### 🔥 Hellcore
-A Minecraft BedWars project I'm working on.
-
-**IP:** `play.hellcore.net`  
-**Ranked BedWars:** [www.hellcore.net/rbw](https://www.hellcore.net/rbw)
-
-- BedWars and Bedfight minigames
-- Ranked BedWars and replay systems
-- Custom server plugins and Discord bots
-
-### 🎮 Minecraft
-- **[McFleet](https://github.com/kqtff/McFleet)**: player stats for the McFleet network
 
 ### 🛠️ Tech
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
